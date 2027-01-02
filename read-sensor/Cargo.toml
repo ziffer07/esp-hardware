@@ -9,23 +9,25 @@ name = "read-sensor"
 path = "./src/bin/main.rs"
 
 [dependencies]
-esp-hal = { version = "~1.1.0", features = ["esp32", "unstable"] }
+esp-hal = { version = "~1.1.0", features = ["esp32", "log-04", "unstable"] }
 
-esp-rtos = { version = "0.3.0", features = ["embassy", "esp32"] }
+esp-rtos = { version = "0.3.0", features = ["embassy", "esp32", "log-04"] }
 
-esp-bootloader-esp-idf = { version = "0.5.0", features = ["esp32"] }
+esp-bootloader-esp-idf = { version = "0.5.0", features = ["esp32", "log-04"] }
 
 embassy-executor = { version = "0.10.0", features = [] }
 embassy-time = "0.5.0"
 esp-backtrace = { version = "0.19.0", features = [
   "esp32",
   "panic-handler",
+  "log-04"
   "println",
 ] }
 esp-println = { version = "0.17.0", features = ["esp32"] }
 
 critical-section = "1.2.0"
 static_cell      = "2.1.1"
+esp-log = { version = "0.1.0", features = ["esp32", "log-04"] }
 
 
 # For fine tuning these settings, please refer to https://doc.rust-lang.org/cargo/reference/profiles.html
